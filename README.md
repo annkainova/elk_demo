@@ -17,3 +17,12 @@
 - Для добавления данных в Kibana нужно сначала создать Index Pattern, по которому будут подгружаться индексы из ES
 
 > Упражнение разработано в рамках курса [OTUS / Data Engineer](https://otus.ru/lessons/data-engineer/)
+
+## Решение
+
+- Конфигурация Logstash: [`logstash/clickstream.conf`](logstash/clickstream.conf)
+- Экспорт дашборда Kibana (Stack Management → Saved Objects → Import): [`kibana/dashboard.ndjson`](kibana/dashboard.ndjson)
+
+Загружено 15 789 записей; 218 мусорных строк исходного файла отброшены фильтром.
+
+![Дашборд: распределение запросов по status_code во времени](dashboard.png)
